@@ -17,5 +17,4 @@ console.log();
 // 3
 console.log(`3)`);
 let numerosP = [5, 1, 3, 9, 10, 12];
-
 pares(numerosP);
